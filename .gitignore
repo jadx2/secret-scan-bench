@@ -1,0 +1,6 @@
+# Keep everything out unless listed: reports, results and logs describe the repositories that were scanned.
+/*
+!/.gitignore
+!/README.md
+!/*.py
+!/setup.sh
